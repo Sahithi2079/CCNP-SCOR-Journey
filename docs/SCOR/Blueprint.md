@@ -1,8 +1,7 @@
-Implementing and Operating Cisco Security Core Technologies (350-701)
-Exam Description: Implementing and Operating Cisco Security Core Technologies (SCOR 350-701) is a 120-minute exam associated with the CCNP and CCIE Security Certifications. This exam tests a candidate's knowledge of implementing and operating core security technologies including network security, cloud security,  content security, endpoint protection and detection, secure network access, visibility and enforcements. The course, Implementing and Operating Cisco Security Core Technologies, helps candidates to prepare for this exam.
-The following topics are general guidelines for the content likely to be included on the exam. However, other related topics may also appear on any specific delivery of the exam. To better reflect the contents of the exam and for clarity purposes, the guidelines below may change at any time without notice.
+**Implementing and Operating Cisco Security Core Technologies (350-701)**
 
-25% 1.0 Security Concepts
+## 25% 1.0 Security Concepts
+
 1.1 Explain common threats against on-premises and cloud environments
   1.1.a On-premises: viruses, trojans, DoS/DDoS attacks, phishing, rootkits, man-in-the middle attacks, SQL injection, cross-site scripting, malware
   1.1.b Cloud: data breaches, insecure APIs, DoS/DDoS, compromised credentials
@@ -15,12 +14,13 @@ The following topics are general guidelines for the content likely to be include
 1.8 Explain DNAC APIs for network provisioning, optimization, monitoring, and troubleshooting
 1.9 Interpret basic Python scripts used to call Cisco Security appliances APIs
 
-20% 2.0 Network Security
+## 20% 2.0 Network Security
+
 2.1 Compare network security solutions that provide intrusion prevention and firewall capabilities
 2.2 Describe deployment models of network security solutions and architectures that provide intrusion prevention and firewall capabilities
 2.3 Describe the components, capabilities, and benefits of NetFlow and Flexible NetFlow records
 2.4 Configure and verify network infrastructure security methods (router, switch, wireless)
-  2.4.a Layer 2 methods (Network segmentation using VLANs and VRF-lite; Layer 2 and port security; DHCP snooping; Dynamic ARP inspection; storm control; PVLANs to segregate network traffic; and defenses against MAC, ARP, VLAN hopping, STP, and DHCP rogue attacks
+  2.4.a Layer 2 methods (Network segmentation using VLANs and VRF-lite; Layer 2 and port security; DHCP snooping; Dynamic ARP inspection; storm control; PVLANs to segregate network traffic; and defenses against MAC, ARP, VLAN hopping, STP, and DHCP rogue attacks)
   2.4.b Device hardening of network infrastructure security devices (control plane, data plane, management plane, and routing protocol security)
 2.5 Implement segmentation, access control policies, AVC, URL filtering, and malware protection
 2.6 Implement management options for network security solutions such as intrusion prevention and perimeter security (Single vs. multidevice manager, in-band vs. out-of band, CDP, DNS, SCP, SFTP, and DHCP security and risks)
@@ -31,7 +31,8 @@ The following topics are general guidelines for the content likely to be include
   2.9.b Remote access VPN using Cisco AnyConnect Secure Mobility client
   2.9.c Debug commands to view IPsec tunnel establishment and troubleshooting
 
-15% 3.0 Securing the Cloud
+## 15% 3.0 Securing the Cloud
+
 3.1 Identify security solutions for cloud environments
   3.1.a Public, private, hybrid, and community clouds
   3.1.b Cloud service models: SaaS, PaaS, IaaS (NIST 800-145)
@@ -39,13 +40,14 @@ The following topics are general guidelines for the content likely to be include
   3.2.a Patch management in the cloud
   3.2.b Security assessment in the cloud
   3.2.c Cloud-delivered security solutions such as firewall, management, proxy, security intelligence, and CASB
-3.3 Describe the concept of DevSecOps (CI/CD pipeline, container orchestration, and security
+3.3 Describe the concept of DevSecOps (CI/CD pipeline, container orchestration, and security)
 3.4 Implement application and data security in cloud environments
 3.5 Identify security capabilities, deployment models, and policy management to secure the cloud
 3.6 Configure cloud logging and monitoring methodologies
 3.7 Describe application and workload security concepts
 
-10% 4.0 Content Security
+## 10% 4.0 Content Security
+
 4.1 Implement traffic redirection and capture methods
 4.2 Describe web proxy identity and authentication including transparent user identification
 4.3 Compare the components, capabilities, and benefits of local and cloud-based email and web solutions (ESA, CES, WSA)
@@ -55,7 +57,8 @@ The following topics are general guidelines for the content likely to be include
 4.7 Describe the components, capabilities, and benefits of Cisco Umbrella
 4.8 Configure and verify web security controls on Cisco Umbrella (identities, URL content settings, destination lists, and reporting)
 
-15% 5.0 Endpoint Protection and Detection
+## 15% 5.0 Endpoint Protection and Detection
+
 5.1 Compare Endpoint Protection Platforms (EPP) and Endpoint Detection & Response (EDR) solutions
 5.2 Explain antimalware, retrospective security, Indication of Compromise (IOC), antivirus, dynamic file analysis, and endpoint-sourced telemetry
 5.3 Configure and verify outbreak control and quarantines to limit infection
@@ -65,7 +68,8 @@ The following topics are general guidelines for the content likely to be include
 5.7 Describe endpoint posture assessment solutions to ensure endpoint security
 5.8 Explain the importance of an endpoint patching strategy
 
-15% 6.0 Secure Network Access, Visibility, and Enforcement
+## 15% 6.0 Secure Network Access, Visibility, and Enforcement
+
 6.1 Describe identity management and secure network access concepts such as guest services, profiling, posture assessment and BYOD
 6.2 Configure and verify network access device functionality such as 802.1X, MAB, WebAuth
 6.3 Describe network access with CoA

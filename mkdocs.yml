@@ -1,5 +1,5 @@
 site_name: "CCNP SCOR Journey"
-site_url: "https://Sahithi2079.github.io/ccnp-scor-journey/"
+site_url: "https://Sahithi2079.github.io/CCNP-SCOR-Journey/"
 
 theme:
   name: material
@@ -11,18 +11,16 @@ theme:
 
 plugins:
   - search
-  - blog
-  - tags
 
 nav:
   - Home: index.md
-  - About: About Me.md
+  - About: about.md
 
   - Weekly Blog:
-    - Blog/index.md
+    - blog/index.md
 
   - SCOR Study Notes:
-    - SCOR/Blueprint.md
+    - scor/blueprint.md
 
 
 
